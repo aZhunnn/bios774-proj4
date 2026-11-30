@@ -1,0 +1,19 @@
+{
+  "modalities": {
+    "images": {
+      "type": "image",
+      "format": "fixture",
+      "sample_ids": ["img-1", "img-2", "img-3"],
+      "sample_count": 3,
+      "feature_count": 4096,
+      "batch_metadata_available": false
+    },
+    "reports": {
+      "type": "text",
+      "format": "fixture",
+      "sample_ids": ["img-1", "img-2", "img-3"],
+      "sample_count": 3,
+      "batch_metadata_available": false
+    }
+  }
+}

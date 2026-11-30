@@ -1,0 +1,25 @@
+{
+  "modalities": {
+    "rna": {
+      "type": "scrna",
+      "format": "fixture",
+      "sample_ids": ["cell-1", "cell-2", "cell-3", "cell-4"],
+      "sample_count": 4,
+      "feature_count": 120,
+      "sparse": true,
+      "missing_count": 1,
+      "labels_available": false,
+      "matrix": [[3,0,1,0,2,0,1,0,0,1],[0,2,0,1,0,3,0,1,0,0],[4,0,2,0,1,0,0,2,0,1],[0,1,0,2,0,1,0,0,3,0]]
+    },
+    "atac": {
+      "type": "scatac",
+      "format": "fixture",
+      "sample_ids": ["cell-1", "cell-2", "cell-3", "cell-4"],
+      "sample_count": 4,
+      "feature_count": 5000,
+      "sparse": true,
+      "labels_available": false,
+      "matrix": [[1,0,0,1,0,0,1,0,0,0],[0,1,1,0,0,1,0,0,0,1],[1,0,0,0,1,0,0,1,0,0],[0,0,1,0,0,1,0,0,1,0]]
+    }
+  }
+}
